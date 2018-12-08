@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 13453fe29df63f4439abb8032d3eba9d
+timeCreated: 1543181344
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: How To Disappear
+  fontNames:
+  - How To Disappear
+  fallbackFontReferences: []
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

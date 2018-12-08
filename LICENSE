@@ -1,0 +1,82 @@
+MIT License
+
+Copyright (c) 2018 Pablo Henrique de Souza Carmo
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Scope of this license
+
+The MIT License above applies only to the original C# source code authored by
+Pablo Henrique de Souza Carmo in Assets/Scripts/.
+
+It does not grant rights to third-party materials included in or referenced by
+this repository, including characters, sprites, images, fonts, music, sound
+effects, or builds containing those materials. Those materials remain subject
+to the rights of their respective owners.
+
+The presence of a third-party material in this repository does not imply that
+it is licensed under the MIT License or that permission to redistribute it has
+been granted.
+
+Project context
+
+Quiz Jurídico was independently developed by Pablo Henrique de Souza Carmo
+for his sister's final-project (TCC) presentation in the Técnico Jurídico
+course at ETEC Jorge Street, São Caetano do Sul, Brazil. This context
+does not extend the MIT License to third-party resources.
+
+Third-party fonts
+
+The following notices were found in the embedded metadata of the font files.
+These notices identify their stated creators or terms; they do not constitute
+a grant of redistribution rights by this repository's author.
+
+- Assets/Fonts/EASPORTS15.ttf:
+  "Copyrighted 2008 by Ghettoshark".
+- Assets/Fonts/How To Disappear.ttf:
+  "Imagex. 2016. All Rights Reserved"; creator: IMAGEX;
+  marked "Free for personal use ONLY".
+- Assets/Fonts/JandaManateeSolid.ttf:
+  "Copyright (c) 2012 by Kimberly Geswein. All rights reserved."
+  Creator website: https://kimberlygeswein.com/
+- Assets/Fonts/Pixeled.ttf:
+  "Copyright OmegaPC777 2016"; creator: OmegaPC777;
+  marked "FontStruct Non-Commercial License".
+  Platform identified in metadata: https://fontstruct.com/
+
+These fonts are excluded from the MIT License above. Their respective
+license terms remain applicable. No accompanying license documents were
+found in the examined project files; embedded notices alone do not establish
+all applicable conditions for embedding, modification, or redistribution.
+
+Images and other visual resources
+
+Images in Assets/Layout/, including wallpaper, buttons, arrows, and other
+interface graphics, are excluded from the MIT License above. Their origin,
+authorship, and redistribution permissions have not been verified.
+
+The filename Assets/Layout/HUD/icons8-back-arrow-1002.png suggests an Icons8
+source, but its origin and applicable license have not been confirmed.
+Reference for verifying that resource: https://icons8.com/
+
+All third-party resources remain subject to the rights and terms of their
+respective holders. Attribution and academic use do not by themselves grant
+permission to redistribute these files.
